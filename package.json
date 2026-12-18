@@ -1,0 +1,9 @@
+{
+  "name": "word-count",
+  "version": "1.0.0",
+  "description": "Counts words in text passed on standard input.",
+  "type": "module",
+  "bin": { "word-count": "index.js" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
